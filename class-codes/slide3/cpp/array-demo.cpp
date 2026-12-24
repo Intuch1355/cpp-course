@@ -3,7 +3,8 @@
 using namespace std;
 const size_t SIZE {4};
 int main() {
-    int list[SIZE] {1,2,3,4};
+    int list[SIZE];
+    //int list[SIZE] {1,2,3,4};
     //int list[] {1,2,3,4};
     //int list[SIZE]{0};
     //not the same as print(list) in python
@@ -17,7 +18,7 @@ int main() {
     cout << "Length of array2: ";
     cout << list2.size() << endl;*/
     //output elements
-    for(int i{0}; i < SIZE; i++) {
+    for(size_t i{0}; i < SIZE; i++) {
         cout << list[i] << " ";   
     }    
     cout << endl;
@@ -37,8 +38,8 @@ int main() {
     }        
     cout << endl;*/
     //compare arrays ?
-    
-    /*int list2[SIZE] {1,2,3,4};
+    /*
+    int list2[SIZE] {1,2,3,4};
     
     if (list == list2) {
         cout << "equal" << endl;
@@ -69,7 +70,9 @@ int main() {
     /*int n;
     cout << "enter array size ";
     cin >> n;
-    int a[n];*/ 
-
+    int a[n]; 
+    a[0] = 1;
+    cout << "First element: " << a[0] << endl;
+    */
     return 0;
 }
